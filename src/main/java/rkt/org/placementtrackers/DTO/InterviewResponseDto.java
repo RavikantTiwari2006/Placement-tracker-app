@@ -14,6 +14,5 @@ public class InterviewResponseDto {
     private Long id;
     private String roundType;
     private LocalDateTime interviewSchedule;
-    private String status;
     private String result ;
 }
