@@ -24,6 +24,7 @@ public class CompanyService {
         company.setLocation(companyRequestDto.getLocation());
         company.setPackageOffered(companyRequestDto.getPackageOffered());
         company.setEligibilityCriteria(companyRequestDto.getEligibilityCriteria());
+        company.setJobRole(companyRequestDto.getJobRole());
         Company saveCompany = companyRepository.save(company);
         return mapToDto(saveCompany);
     }

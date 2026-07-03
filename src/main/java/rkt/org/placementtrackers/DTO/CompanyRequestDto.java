@@ -13,4 +13,5 @@ public class CompanyRequestDto {
     private String location;
     private String eligibilityCriteria;
     private String packageOffered;
+    private String jobRole;
 }
